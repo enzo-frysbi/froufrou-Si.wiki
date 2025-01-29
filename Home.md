@@ -1,1 +1,1 @@
-Benvento nella pagina froufrou-Si wiki!
+Benvenuto nella pagina froufrou-Si wiki!
